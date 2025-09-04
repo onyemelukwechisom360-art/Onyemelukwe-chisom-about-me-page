@@ -1,0 +1,26 @@
+@import url( 'https://fonts.googleapis.com/css2?famly=montserrat:wght@100;200');
+{
+    margn:0px;
+    paddng:0px:
+    box-szng: border-box;
+    font-famly: 'Montserrat', sans-serif;
+}
+.hero{
+    width:100%;
+    min-height: 100vh;
+}
+.contaner{
+    width:90%;
+    display: block;
+    margin: auto;
+    padding-top: 100px;
+}
+.article{
+    float: left;
+    width: 55%;
+    padding-right: 25px;
+}
+.image-section{
+    float: right;
+    width: 45%;
+}
